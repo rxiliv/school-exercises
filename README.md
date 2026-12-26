@@ -5,6 +5,6 @@ Istituto di Istruzione Superiore Archimede - Treviglio
 Collection of the exercises completed for school purposes (School Year 2026/27)
 
 ## Contents
-- 05 Oct 2026 - HTML - Press kit
 - 01 Oct 2026 - HTML - Portfolio
+- 05 Oct 2026 - HTML - Press kit
 - 20 Oct 2026 - HTML - Concessionario
